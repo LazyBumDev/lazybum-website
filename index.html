@@ -1,14 +1,78 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="eng">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Eerste Beginsel website</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Where the food at?</title>
+  <meta name="description" content="Drawings, games, music and video's of lazybum.">
+
+  <!-- Opmaak: alle kleuren en de indeling staan in style.css -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Gedrag: script.js regelt licht/donker. Het staat hier in de head, zodat het
+       thema meteen goed staat en de pagina niet even in het verkeerde thema knippert -->
+  <script src="script.js"></script>
 </head>
 <body>
-    <p style="font-family: Arial, sans-serif; font-size: 16px; color: #333;">
-        <h1 style="font-size: 24px; color: #007BFF;">Welcome to My Website</h1>
-        <p>This is a simple HTML page created as an example.</p>
-        <p>Feel free to explore and modify the content as you like.</p> 
+
+  <!-- ===== BALK BOVENAAN: logo, menu en de licht/donker-knop ===== -->
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="logo" href="#top">Lazybum</a>
+
+      <nav class="menu" aria-label="Hoofdmenu">
+        <a href="#galerij">Galerij</a>
+        <a href="#games">Games</a>
+        <a href="#soundtracks">Soundtracks</a>
+        <a href="#videos">Video's</a>
+        <a href="#About">About me</a>
+      </nav>
+
+      <!-- De tekst van deze knop zet script.js zelf (Donker of Licht) -->
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false">Donker</button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== HOOFDBANNER: hier komt later je eigen tekening als achtergrond (zie style.css) ===== -->
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Welcome</p>
+        <h1>Weary travelers, welcome to my world.</h1>
+        <p class="lead">Drawings, games, music and video's.</p>
+      </div>
+    </section>
+
+    <!-- ===== WERK: elke sectie heeft een id, zodat het menu er naartoe kan springen ===== -->
+    <section id="galerij" class="wrap section">
+      <h2>Gallery</h2>
+      <p class="card">My drawings and sketches.</p>
+    </section>
+
+    <section id="games" class="wrap section">
+      <h2>Games</h2>
+      <p class="card">Here come games (someday).</p>
+    </section>
+
+    <section id="soundtracks" class="wrap section">
+      <h2>Soundtracks</h2>
+      <p class="card">Protect your ears.</p>
+    </section>
+
+    <section id="videos" class="wrap section">
+      <h2>Video's</h2>
+      <p class="card">Have i ever even made a video?.</p>
+    </section>
+
+    <section id="About" class="wrap section">
+      <h2>About me</h2>
+      <p class="card">Tell me about yourself. What you thought i was gonna talk about myself?</p>
+    </section>
+
+  </main>
+
+  <footer class="wrap footer">Made on my own server. 💪</footer>
+
 </body>
 </html>
